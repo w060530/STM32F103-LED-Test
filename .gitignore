@@ -1,0 +1,16 @@
+# Build output
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# STM32CubeMX backup
+*.ioc.bak
